@@ -18,10 +18,10 @@ To operationalize the age of the artists, I went to Google and looked up the age
 
 I did the same to find whether the song is a pop song or not, going to Spotify and checking to see if the song is pop and analyzing it.
 
-The data collected for each song was put into 2 different categories: the artist's gender and the release year of a song. Each artist was put into a category as either male or female based on the artist performing the song. The release year was logged to show when each song was released. These categories helped correlate the songs and to look for similar patterns between the artists and the years their songs were released
+The data collected for each song was put into 2 different categories: the artist's age and whether or not the song was pop or not. The artist's age was recorded to show how old an artist was during the release of a song. These categories helped me correlate the songs and to look for patterns between the age of an artist and the age they were when they released a song. 
 
-The duration of each song was measured by a song's length in seconds. Each song's length was collected and compared to see which song was longer than another. This data helped identify the lengths of songs and helped determine whether the top 100 Spotify Billboard songs were short, medium, or long in duration. 
+Whether a song was pop or not was determined by looking into the genre and style of the music. Each song was placed into a category based on whether a song was pop or not; this data helped me identify how many songs in Spotify's top 100 Billboard songs were pop.
 
 I measured my personal enjoyment on a scale of 1-10, with 1 meaning I disliked the song and 10 meaning I loved the song.
 
-My final variable was the album each song was on. This was used as a grouping variable to measure the differences between not only the individual songs, but the albums as a whole. 
+The artist's age and whether or not a song is pop were compared to look for patterns between them. This helped me determine if there was any connection between the 2 variables in any way.
