@@ -67,3 +67,4 @@ table(my_dataset$college_grad, my_dataset$coneduc)
 
 # Step 7: chi-squared test on the contigency table
 
+chisq.test(table(dataset$age, dataset$pop))
