@@ -1,70 +1,27 @@
 # fitzpad-final_project.R
+# STA 145 Final Project
 
-# STA 145 Final Project, Activity 3.1: Upload your data into R
-
-
-# Step 3: load the tidyverse
-
-
+#load packages
 library(readr)
 
-library(ggplot2)
+# load data
+data<-read.csv("data.csv")
 
-library(haven)
-
-library(pop)
-
-
-
-# Step 4: set the working directory and load the data
-
-
-setwd("/courses/STA145/fitzpad3")
-
-
-data <- read_delim("data.csv")
-
-mean(data$Woman)
-sd(data$Woman)
-
-hist(data$Woman)
-
-summary(data$Woman)
-
-min(data$Woman)
-
-max(data$Woman)
-
-data$Followers
-
-mean(data$streams)
-
-sd(data$streams)
-
-min(data$streams)
-
-
-mean(data)
-
-# Step 5: run the three checks
+# Three Checks
 dim(data)
-
 names(data)
-
 summary(data)
 
-max(data$Band)
+# Descriptive Statistics
+sd(data$age_of_artist)
+mean(data$age_of_artist)
+min(data$age_of_artist)
+max(data$age_of_artist)
+table(data$pop)
 
+#linear regression 
+linear_model<-lm(age_of_artist~as.factor(pop), data=data)
+summary(linear_model)
 
-table(data$American)
-
-table(data$`Explicit lyrics`)
-
-# Step 6: contingency table of two qualitative variables
-
-table(my_dataset$college_grad, my_dataset$coneduc)
-
-
-# Step 7: chi-squared test on the contigency table
-
-chisq.test(table(dataset$age, dataset$pop))
+# Box plot
+boxplot(age_of_artist~as.factor(pop), data=data)
